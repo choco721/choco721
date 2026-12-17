@@ -86,7 +86,7 @@ Time series analysis and forecasting of U.S. air passenger traffic (RPM, 2002-20
 🛢️ **[wti-crude-oil-time-series-analysis](https://github.com/choco721/wti-crude-oil-time-series-analysis)**
 Exploratory time series analysis of WTI crude oil prices (1986-present). ADF test, ACF/PACF, classical decomposition and Holt-Winters smoothing. `Python` `Time Series` `EDA`
 
-🔥 **[PatagonIA](https://github.com/choco721/PatagonIA)**
+🔥 **[PatagonIA](https://github.com/aformen9/PatagonIA.git)**
 Wildfire risk prediction in Argentine Patagonia using machine learning. Web scraping → feature engineering → classification models. `Python` `scikit-learn` `ML`
 
 🎲 **[Pseudorandom-generators-from-scratch](https://github.com/choco721/Pseudorandom-generators-from-scratch)**
